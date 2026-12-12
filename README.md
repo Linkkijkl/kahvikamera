@@ -3,10 +3,12 @@
 Hosted at: <https://kattila.linkkijkl.fi>
 API hosted at: <https://kattila-api.linkkijkl.fi>
 
-To-do list:
+## To-do list
 
-- Add coffee inference model
-- Add background service workers for PWA
+- [ ] Add coffee inference model
+- [ ] Add background service workers for PWA
+- [ ] Re-evaluate using [hugo](https://gohugo.io) instead of zola
+- [ ] Add a devcontainer config
 
 ## Development
 
