@@ -24,3 +24,7 @@ Go to [zola docs](https://www.getzola.org/documentation/getting-started/cli-usag
 `docker compose up`
 
 When you are done `docker compose down`
+
+## Deployment
+
+Since this project builds a static site, all that is needed is a static site host. The content to be published on the site host will be in the `/public` directory.
